@@ -1,0 +1,16 @@
+<!doctype html>
+<html>
+  <head><meta charset="utf-8"><title>Apply Leave</title></head>
+  <body>
+    <h2>Apply Leave</h2>
+    <form action="apply" method="post">
+      Leave Type: <select name="leaveType">
+        <option value="sick">Sick</option>
+        <option value="casual">Casual</option>
+        <option value="earned">Earned</option>
+      </select><br/>
+      <input type="hidden" name="empId" value="${empId}" />
+      <button type="submit">Apply</button>
+    </form>
+  </body>
+</html>
